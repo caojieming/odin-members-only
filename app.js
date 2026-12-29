@@ -4,17 +4,11 @@ try {
 } catch(error) {}
 
 const path = require("node:path");
-const { Pool } = require("pg");
 const express = require("express");
 const session = require("express-session");
 
 const passport = require("./auth/authController");
 
-
-const pool = new Pool({
-  // add your configuration
-  connectionString: process.env.LOCAL_DB_URL
-});
 
 // standard express app setup
 const app = express();
